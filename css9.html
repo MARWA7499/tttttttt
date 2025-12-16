@@ -1,0 +1,61 @@
+          <!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Exemple Pseudo-classes</title>
+<style>
+/* Liens */
+a {
+  text-decoration: none;
+  color: blue;
+}
+a:hover {
+  color: red; /* quand on survole */
+}
+a:visited {
+  color: purple; /* liens visités */
+}
+
+/* Listes */
+li:first-child {
+  font-weight: bold; /* premier enfant en gras */
+}
+li:last-child {
+  font-style: italic; /* dernier enfant en italique */
+}
+li:nth-child(2) {
+  background-color: yellow; /* deuxième élément */
+}
+
+/* Champs de formulaire */
+input:focus {
+  border: 2px solid green; /* bordure verte quand focus */
+}
+
+/* Élément vide */
+div:empty {
+  border: 2px dashed red;
+  padding: 10px;
+}
+</style>
+</head>
+<body>
+
+<h2>Pseudo-classes Exemple</h2>
+
+<p><a href="#">Lien normal</a></p>
+<p><a href="#">Lien visité</a></p>
+
+<ul>
+  <li>Premier élément</li>
+  <li>Deuxième élément</li>
+  <li>Troisième élément</li>
+</ul>
+
+<p>Champ de formulaire :</p>
+<input type="text" placeholder="Tapez ici...">
+
+<div></div> <!-- Ce div est vide, donc il aura une bordure rouge -->
+
+</body>
+</html>
